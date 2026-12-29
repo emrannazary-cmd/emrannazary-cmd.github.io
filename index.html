@@ -71,13 +71,11 @@ footer{text-align:center;padding:20px;color:var(--m);font-size:.82rem}
     <div class="cd"><span>☎ تماس اول</span><a href="tel:+93799590132" class="cv">0799590132</a></div>
     <div class="cd"><span>☎ تماس دوم</span><a href="tel:+93701249308" class="cv">0701249308</a></div>
     <div class="cd"><span>@ ایمیل</span><a href="mailto:awysm3719@gmail.com" class="cv">awysm3719@gmail.com</a></div>
-    <div class="cd"><span>TG تلگرام</span><a href="#" onclick="openTg();return false;" class="cv">@EmranGSM</a></div>
-    <div class="cd"><span>IG اینستاگرام</span><a href="#" onclick="openIg();return false;" class="cv">@emran_nazary0</a></div>
+    <div class="cd"><span>TG تلگرام</span><a href="https://t.me" target="_blank" class="cv">@EmranGSM</a></div>
+    <div class="cd"><span>IG اینستاگرام</span><a href="https://instagram.com" target="_blank" class="cv">@emran_nazary0</a></div>
     <div class="cd"><span>⌖ آدرس</span><span class="cv" style="direction:rtl">فرقه، هرات، افغانستان</span></div>
   </div></div></section>
-</div>
-
-<div id="pg-s" class="pg">
+</div><div id="pg-s" class="pg">
   <section style="border:none"><div class="w">
     <h2>خدمات مجازی اینستاگرام</h2>
     <div id="st1">
@@ -119,3 +117,32 @@ var ct='';
 var sd={
 f:{t:'فالوور اینستاگرام',n:'با گارانتی معتبر',p:[{q:1000,l:'1K فالوور',c:120},{q:5000,l:'5K فالوور',c:500},{q:10000,l:'10K فالوور',c:900}],o:[{q:1000,x:'1K فالوور',c:120},{q:2000,x:'2K فالوور',c:240},{q:3000,x:'3K فالوور',c:360},{q:5000,x:'5K فالوور',c:500},{q:10000,x:'10K فالوور',c:900},{q:20000,x:'20K فالوور',c:1800},{q:50000,x:'50K فالوور',c:4500}]},
 l:{t:'لایک اینستاگرام',n:'با ضمانت · حداکثر سفارش 100K',p:[{q:1000,l:'1K لایک',c:90},{q:5000,l:'5K لایک',c:400},{q:10000,l:'10K لایک',c:700}],o:[{q:1000,x:'1K لایک',c:90},{q:2000,x:'2K لایک',c:180},{q:5000,x:'5K لایک',c:400},{q:10000,x:'10K لایک',c:700},{q:25000,x:'25K لایک',c:1750},{q:50000,x:'50K لایک',c:3500},{q:100000,x:'100K لایک (حداکثر)',c:7000}]},
+v:{t:'ویو اینستاگرام',n:'حداکثر سفارش 10M',p:[{q:10000,l:'10K ویو',c:30},{q:50000,l:'50K ویو',c:120},{q:100000,l:'100K ویو',c:200}],o:[{q:10000,x:'10K ویو',c:30},{q:20000,x:'20K ویو',c:60},{q:50000,x:'50K ویو',c:120},{q:100000,x:'100K ویو',c:200},{q:500000,x:'500K ویو',c:1000},{q:1000000,x:'1M ویو',c:2000},{q:5000000,x:'5M ویو',c:10000},{q:10000000,x:'10M ویو (حداکثر)',c:20000}]}
+};
+function sp(p){document.querySelectorAll('.pg').forEach(function(e){e.classList.remove('act')});document.querySelectorAll('.tb').forEach(function(e){e.classList.remove('act')});document.getElementById('pg-'+p).classList.add('act');document.getElementById('t-'+p).classList.add('act');}
+function st(n){['st1','st2','st3'].forEach(function(i,x){document.getElementById(i).style.display=(x+1===n?'block':'none')});}
+function ord(t){
+ct=t;var d=sd[t];st(3);
+document.getElementById('ot').innerText=d.t;document.getElementById('on').innerText=d.n;
+var pc=document.getElementById('pkc');pc.innerHTML='';
+d.p.forEach(function(k){var e=document.createElement('div');e.className='pk';e.innerHTML='<strong>'+k.l+'</strong><span>'+k.c+' افغانی</span>';e.onclick=function(){document.getElementById('qs').value=k.q;cp();};pc.appendChild(e);});
+var s=document.getElementById('qs');s.innerHTML='';
+d.o.forEach(function(o){var op=document.createElement('option');op.value=o.q;op.dataset.c=o.c;op.dataset.x=o.x;op.innerText=o.x+' - '+o.c+' افغانی';s.appendChild(op);});
+cp();
+}
+function cp(){
+var s=document.getElementById('qs'),op=s.options[s.selectedIndex],q=parseInt(s.value);
+document.getElementById('tp').innerText=op.dataset.c+' افغانی';
+document.querySelectorAll('.pk').forEach(function(e,i){e.classList.toggle('s',sd[ct].p[i].q===q)});
+}
+function tg(){
+var s=document.getElementById('qs'),op=s.options[s.selectedIndex];
+var l=document.getElementById('ol').value.trim(),p=document.getElementById('op').value.trim();
+if(!l){alert('لینک را وارد کنید');return;}if(!p){alert('شماره تماس را وارد کنید');return;}
+var m='سفارش جدید از سایت:\nخدمت: '+sd[ct].t+'\nتعداد: '+op.dataset.x+'\nقیمت کل: '+op.dataset.c+' افغانی\nلینک: '+l+'\nشماره تماس: '+p;
+window.location.href='https://t.me;
+}
+</script>
+</body>
+</html>
+
