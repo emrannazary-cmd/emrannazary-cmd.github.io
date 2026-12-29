@@ -1,99 +1,906 @@
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-site-verification" content="H5kPU6baIUnBvEVFODTf5IPEFL2b3h9VoLbAIKYYpYI">
-<title>Emran Nazary | عمران نظری - متخصص نرم‌افزار، شبکه و خدمات مجازی</title>
-<meta name="description" content="وبسایت رسمی عمران نظری (Emran Nazary)، متخصص نرم‌افزار و شبکه در هرات افغانستان و ارائه دهنده خدمات مجازی اینستاگرام با ضمانت.">
+<meta name="description" content="وب‌سایت رسمی عمران نظری، متخصص نرم‌افزار و شبکه در هرات افغانستان.">
+<meta name="author" content="Emran Nazary">
+<title>Emran Nazary | عمران نظری</title>
+
 <style>
-*{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,-apple-system,Tahoma,sans-serif}
-body{background:#0f172a;color:#f8fafc;line-height:1.6}
-.w{max-width:900px;margin:0 auto;padding:0 16px}
-header{background:#1e293b;border-bottom:1px solid #334155;padding:12px 0;position:sticky;top:0;z-index:10}
-.nav{display:flex;justify-content:space-between;align-items:center}
-.logo{font-weight:800;font-size:1.1rem}.logo span{color:#38bdf8}
-.tb{background:#0f172a;color:#fff;border:1px solid #334155;padding:7px 14px;border-radius:8px;font-weight:700;cursor:pointer}
-.tb.act{background:#38bdf8;color:#0f172a;border-color:#38bdf8}
-.pg{display:none;padding:24px 0}.pg.act{display:block}
-.hero{text-align:center;padding:30px 10px;background:#1e293b;border-radius:14px;border:1px solid #334155;margin-bottom:20px}
-h1{font-size:1.9rem;margin-bottom:4px}.en{color:#38bdf8;letter-spacing:2px;font-weight:700;margin-bottom:8px}
-.btn{display:inline-block;padding:10px 20px;border-radius:8px;font-weight:700;margin:6px;cursor:pointer;border:none;background:#38bdf8;color:#0f172a}
-.cd{background:#1e293b;border:1px solid #334155;border-radius:12px;padding:18px;margin-bottom:14px}
-.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
-.ig{max-width:340px;margin:20px auto;background:#1e293b;border:1px solid #334155;border-radius:14px;padding:26px;text-align:center;cursor:pointer}
-.igi{width:64px;height:64px;margin:0 auto 12px;border-radius:16px;background:linear-gradient(45deg,#f09433,#dc2743,#bc1888);display:flex;align-items:center;justify-content:center;font-size:1.6rem;font-weight:800}
-.ob{max-width:480px;margin:10px auto;background:#1e293b;border:1px solid #334155;border-radius:14px;padding:20px}
-.pgs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
-.pk{background:#0f172a;border:1px solid #334155;border-radius:8px;padding:10px 4px;text-align:center;cursor:pointer}
-.pk.s{border-color:#38bdf8;background:#38bdf822}
-.pk strong{display:block;color:#38bdf8;font-size:.92rem}.pk span{font-size:.78rem}
-label{display:block;font-size:.85rem;color:#94a3b8;margin:10px 0 4px}
-input,select{width:100%;padding:10px;border-radius:8px;border:1px solid #334155;background:#0f172a;color:#fff;font-size:.95rem}
-.pb{background:#10b98122;border:1px solid #10b981;border-radius:8px;padding:12px;margin:14px 0;display:flex;justify-content:space-between;font-weight:700}
-.btg{width:100%;background:#24A1DE;color:#fff;padding:12px;border:none;border-radius:8px;font-size:1rem;font-weight:700;cursor:pointer}
-.bbk{background:#334155;color:#fff;border:none;padding:7px 14px;border-radius:6px;cursor:pointer;margin-bottom:12px}
-.nt{background:#f59e0b22;color:#fbbf24;padding:5px 10px;border-radius:6px;font-size:.82rem;display:inline-block;margin-bottom:10px}
-footer{text-align:center;padding:20px;color:#94a3b8;font-size:.82rem}
+:root{
+  --bg:#080e1b;
+  --panel:#111c30;
+  --panel2:#182741;
+  --text:#f3f6ff;
+  --muted:#a8b5cc;
+  --blue:#438cff;
+  --purple:#795cff;
+  --border:rgba(255,255,255,.1);
+  --green:#28c994;
+  --shadow:0 15px 45px rgba(0,0,0,.25);
+}
+body.light{
+  --bg:#f2f5fb;
+  --panel:#fff;
+  --panel2:#eaf0fa;
+  --text:#17243a;
+  --muted:#65738b;
+  --border:rgba(20,40,80,.12);
+  --shadow:0 12px 35px rgba(20,40,80,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Tahoma,Arial,sans-serif;
+  line-height:1.85;
+  transition:.25s;
+}
+a{text-decoration:none;color:inherit}
+button,input,select{font:inherit}
+button{cursor:pointer}
+.container{width:min(1080px,92%);margin:auto}
+
+/* HEADER */
+header{
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:var(--bg);
+  border-bottom:1px solid var(--border);
+}
+.nav{
+  min-height:72px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+}
+.logo{
+  direction:ltr;
+  color:var(--blue);
+  font-size:19px;
+  font-weight:900;
+  letter-spacing:.5px;
+}
+.nav-actions{display:flex;gap:9px;align-items:center}
+.nav-btn,.theme-btn{
+  border:1px solid var(--border);
+  color:var(--text);
+  background:var(--panel);
+  padding:8px 13px;
+  border-radius:11px;
+  font-size:13px;
+}
+.nav-btn.active{
+  background:linear-gradient(120deg,var(--blue),var(--purple));
+  color:white;
+  border-color:transparent;
+}
+
+/* PAGE SYSTEM */
+.page{display:none;min-height:75vh}
+.page.active{display:block}
+
+/* BUTTONS */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  padding:11px 20px;
+  border:0;
+  border-radius:12px;
+  background:linear-gradient(120deg,var(--blue),var(--purple));
+  color:#fff;
+  font-weight:bold;
+  transition:.2s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-outline{
+  background:transparent;
+  border:1px solid var(--border);
+  color:var(--text);
+}
+
+/* ABOUT PAGE */
+.hero{
+  padding:85px 0 65px;
+  text-align:center;
+  background:radial-gradient(ellipse at 50% 0%,rgba(67,140,255,.2),transparent 60%);
+}
+.hero-tag{
+  display:inline-block;
+  color:#91b9ff;
+  background:rgba(67,140,255,.1);
+  border:1px solid rgba(67,140,255,.35);
+  padding:5px 15px;
+  border-radius:30px;
+  font-size:13px;
+}
+.hero h1{
+  font-size:clamp(30px,6vw,52px);
+  line-height:1.5;
+  margin:18px 0 5px;
+}
+.hero h1 span{color:var(--blue)}
+.hero p{
+  max-width:650px;
+  color:var(--muted);
+  margin:12px auto 25px;
+}
+.section{padding:42px 0}
+.section-title{text-align:center;margin-bottom:25px}
+.section-title h2{font-size:26px;margin:0 0 5px}
+.section-title p{color:var(--muted);font-size:13px;margin:0}
+.card{
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:23px;
+  box-shadow:var(--shadow);
+}
+.card h3{margin:0 0 10px}
+.card p{color:var(--muted);font-size:14px;margin:0}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:17px;
+}
+.icon{
+  width:45px;height:45px;
+  display:grid;place-items:center;
+  border-radius:13px;
+  background:rgba(67,140,255,.13);
+  font-size:22px;
+  margin-bottom:13px;
+}
+.skills{display:flex;flex-wrap:wrap;gap:9px;margin-top:15px}
+.skill{
+  background:var(--panel2);
+  border:1px solid var(--border);
+  padding:7px 12px;
+  border-radius:30px;
+  font-size:12px;
+  color:var(--muted);
+}
+.contact-list{display:grid;gap:10px;margin-top:15px}
+.contact-link{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:12px 15px;
+  border:1px solid var(--border);
+  background:var(--panel2);
+  border-radius:12px;
+}
+.contact-link span{
+  direction:ltr;
+  text-align:left;
+  overflow-wrap:anywhere;
+  font-size:14px;
+}
+.contact-link strong{color:var(--blue);font-size:13px}
+
+/* SERVICES PAGE */
+.services-hero{
+  text-align:center;
+  padding:48px 0 25px;
+}
+.services-hero h1{font-size:32px;margin:0 0 5px}
+.services-hero p{color:var(--muted);margin:0}
+.order-wrap{max-width:760px;margin:auto}
+.form-group{margin-bottom:17px}
+label{
+  display:block;
+  color:var(--muted);
+  font-size:13px;
+  margin-bottom:7px;
+}
+input,select{
+  width:100%;
+  padding:13px;
+  background:var(--panel2);
+  border:1px solid var(--border);
+  color:var(--text);
+  border-radius:11px;
+  outline:none;
+}
+input:focus,select:focus{border-color:var(--blue)}
+select option{background:var(--panel);color:var(--text)}
+.price-box{
+  text-align:center;
+  background:rgba(67,140,255,.1);
+  border:1px solid rgba(67,140,255,.3);
+  padding:16px;
+  border-radius:14px;
+  margin:18px 0;
+}
+.price-box small{color:var(--muted)}
+.price{
+  color:var(--blue);
+  font-size:30px;
+  font-weight:900;
+  direction:ltr;
+}
+.invoice{
+  display:none;
+  margin-top:24px;
+  padding:22px;
+  background:var(--panel2);
+  border:1px solid var(--border);
+  border-radius:17px;
+}
+.invoice h3{
+  text-align:center;
+  direction:ltr;
+  margin:0;
+  letter-spacing:1px;
+}
+.invoice-brand{
+  text-align:center;
+  direction:ltr;
+  color:var(--blue);
+  font-size:13px;
+  margin-bottom:18px;
+}
+.invoice-row{
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  padding:10px 0;
+  border-bottom:1px dashed var(--border);
+  font-size:13px;
+}
+.invoice-row span:first-child{color:var(--muted)}
+.invoice-row strong{overflow-wrap:anywhere;text-align:left}
+.invoice-total{
+  text-align:center;
+  color:var(--green);
+  font-size:22px;
+  font-weight:bold;
+  padding:16px 0;
+}
+.invoice-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.invoice-actions a,.invoice-actions button{width:100%}
+.notice{
+  color:var(--muted);
+  font-size:12px;
+  text-align:center;
+  margin-top:12px;
+}
+.tariff-list{display:grid;gap:9px;margin-top:15px}
+.tariff{
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  background:var(--panel2);
+  border:1px solid var(--border);
+  padding:10px 13px;
+  border-radius:11px;
+  font-size:13px;
+}
+.tariff span:last-child{color:var(--blue);font-weight:bold}
+
+/* FOOTER */
+footer{
+  border-top:1px solid var(--border);
+  padding:25px 0;
+  text-align:center;
+  color:var(--muted);
+  font-size:12px;
+}
+.ltr{direction:ltr;text-align:left}
+
+@media(max-width:700px){
+  .grid{grid-template-columns:1fr 1fr}
+  .nav{flex-wrap:wrap;padding:10px 0}
+  .nav-actions{margin-right:auto}
+  .hero{padding:60px 0 45px}
+}
+@media(max-width:480px){
+  .grid{grid-template-columns:1fr}
+  .invoice-actions{grid-template-columns:1fr}
+  .hero h1{font-size:31px}
+  .nav-btn,.theme-btn{padding:7px 10px}
+  .logo{font-size:16px}
+  .contact-link span{font-size:12px}
+}
 </style>
 </head>
+
 <body>
-<header><div class="w nav"><div class="logo">EMRAN<span>.</span>NAZARY</div><div><button class="tb act" id="t-p" onclick="sp('p')">صفحه معرفی</button> <button class="tb" id="t-s" onclick="sp('s')">خدمات مجازی</button></div></div></header>
 
-<div id="pg-p" class="pg act"><div class="w">
-  <div class="hero">
-    <h1>عمران نظری</h1><div class="en">EMRAN NAZARY</div><p>متخصص نرم‌افزار و شبکه در هرات، افغانستان (دارای مدارک MTCNA و MTCRE)</p>
-    <button class="btn" onclick="sp('s')">ورود به خدمات مجازی اینستاگرام</button>
-  </div>
-  <div class="g">
-    <div class="cd"><h3>درباره من</h3><p>فعال حوزه نرم‌افزار در هرات افغانستان، متخصص شبکه‌های کامپیوتری، تجهیزات MikroTik، روتینگ، شبکه‌های بی‌سیم WISP و راهکارهای نرم‌افزاری.</p></div>
-    <div class="cd" style="direction:ltr;text-align:left"><h3>About Me</h3><p>Emran Nazary, Software & Network Specialist in Herat, Afghanistan. Certified in MTCNA & MTCRE, specializing in MikroTik, RouterOS, Routing & Wireless.</p></div>
-  </div>
-  <div class="cd"><h3>راه‌های ارتباطی</h3><p>تماس: 0799590132 / 0701249308 | ایمیل: awysm3719@gmail.com | تلگرام: @EmranGSM | اینستاگرام: @emran_nazary0 | آدرس: فرقه، هرات</p></div>
-</div></div>
+<header>
+  <div class="container nav">
+    <a href="#" class="logo" id="homeLogo">EMRAN NAZARY</a>
 
-<div id="pg-s" class="pg"><div class="w">
-  <div id="st1">
-    <div class="ig" onclick="st(2)">
-      <div class="igi">IG</div><h3>خدمات اینستاگرام</h3><p style="color:#94a3b8;margin:8px 0">فالوور با گارانتی · لایک با ضمانت · ویو فوری</p><span class="btn">مشاهده تعرفه‌ها و سفارش</span>
+    <div class="nav-actions">
+      <button class="nav-btn active" id="aboutTab" type="button">درباره من</button>
+      <button class="nav-btn" id="servicesTab" type="button">خدمات</button>
+      <button class="theme-btn" id="themeToggle" type="button">☀️ / 🌙</button>
     </div>
   </div>
-  <div id="st2" style="display:none">
-    <button class="bbk" onclick="st(1)">→ بازگشت</button>
-    <div class="g">
-      <div class="cd" style="text-align:center;cursor:pointer" onclick="ord('f')"><h3>فالوور اینستاگرام</h3><p>با گارانتی · شروع از ۱۲۰ افغانی</p></div>
-      <div class="cd" style="text-align:center;cursor:pointer" onclick="ord('l')"><h3>لایک اینستاگرام</h3><p>با ضمانت (حداکثر 100K) · شروع از ۹۰ افغانی</p></div>
-      <div class="cd" style="text-align:center;cursor:pointer" onclick="ord('v')"><h3>ویو اینستاگرام</h3><p>حداکثر 10M · شروع از ۳۰ افغانی</p></div>
-    </div>
-  </div>
-  <div id="st3" style="display:none">
-    <div class="ob">
-      <button class="bbk" onclick="st(2)">→ بازگشت</button>
-      <h3 id="ot"></h3><div id="on" class="nt"></div>
-      <div class="pgs" id="pkc"></div>
-      <label>تعداد دقیق سفارش:</label><select id="qs" onchange="cp()"></select>
-      <label>لینک پیج یا پست اینستاگرام:</label><input type="text" id="ol" placeholder="https://instagram.com..." dir="ltr">
-      <label>شماره تماس شما:</label><input type="tel" id="op" placeholder="0799..." dir="ltr">
-      <div class="pb"><span>قیمت نهایی:</span><span id="tp" style="color:#10b981">0 افغانی</span></div>
-      <button class="btg" onclick="tg()">تأیید و ارسال به تلگرام (@EmranGSM)</button>
-    </div>
-  </div>
-</div></div>
+</header>
 
-<footer>© 2026 Emran Nazary</footer>
+<!-- صفحه اول: درباره عمران نظری -->
+<main id="aboutPage" class="page active">
+
+  <section class="hero">
+    <div class="container">
+      <span class="hero-tag">Software & Network Specialist</span>
+      <h1>عمران <span>نظری</span></h1>
+      <p>
+        متخصص نرم‌افزار و شبکه؛ فعال در زمینه MikroTik،
+        RouterOS، شبکه‌های کامپیوتری، Routing و Wireless WISP.
+      </p>
+      <button class="btn" id="goServices" type="button">
+        مشاهده خدمات و ثبت سفارش ←
+      </button>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>درباره عمران نظری</h2>
+        <p>About Emran Nazary</p>
+      </div>
+
+      <div class="card">
+        <h3>Emran Nazary | عمران نظری</h3>
+        <p>
+          عمران نظری، متخصص نرم‌افزار و شبکه است.
+          زمینه‌های تخصصی و کاری او شامل تکنالوژی،
+          شبکه‌های کامپیوتری، سیستم‌های MikroTik و RouterOS،
+          مسیریابی و شبکه‌های بی‌سیم می‌باشد.
+        </p>
+
+        <div class="skills">
+          <span class="skill">نام: Emran Nazary</span>
+          <span class="skill">عمران نظری</span>
+          <span class="skill">Omran Nazari</span>
+          <span class="skill">فرقه، هرات، افغانستان</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>حرفه و تخصص</h2>
+        <p>Professional Skills</p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <div class="icon">🌐</div>
+          <h3>Computer Networking</h3>
+          <p>شبکه‌های کامپیوتری و ارتباطات شبکه‌ای.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">📡</div>
+          <h3>MikroTik & RouterOS</h3>
+          <p>سیستم‌ها و تنظیمات شبکه MikroTik و RouterOS.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">📶</div>
+          <h3>Wireless WISP</h3>
+          <p>شبکه‌های بی‌سیم و خدمات اینترنتی.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">🧭</div>
+          <h3>Routing</h3>
+          <p>مسیریابی و مفاهیم ارتباط بین شبکه‌ها.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">💻</div>
+          <h3>Software</h3>
+          <p>حوزه نرم‌افزار و تکنالوژی کامپیوتری.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">🔧</div>
+          <h3>Network Specialist</h3>
+          <p>تخصص در زمینه شبکه و سیستم‌های ارتباطی.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>مدارک و گواهی‌نامه‌ها</h2>
+        <p>Certificates</p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <div class="icon">🏅</div>
+          <h3>MTCNA</h3>
+          <p>MikroTik Certified Network Associate</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">🏅</div>
+          <h3>MTCRE</h3>
+          <p>MikroTik Certified Routing Engineer</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">📘</div>
+          <h3>مهارت‌های تخصصی</h3>
+          <p>Networking، Routing، Wireless و RouterOS</p>
+        </div>
+      </div>
+      <p class="notice">
+        این بخش نام مدارک و تخصص‌های اعلام‌شده را نمایش می‌دهد؛
+        تصویر یا اعتبارسنجی مدارک در این صفحه درج نشده است.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>راه‌های ارتباطی</h2>
+        <p>Contact Information</p>
+      </div>
+
+      <div class="order-wrap">
+        <div class="card">
+          <h3>ارتباط مستقیم با عمران نظری</h3>
+
+          <div class="contact-list">
+            <a class="contact-link" href="tel:+93799590132">
+              <span>0799590132</span>
+              <strong>شماره تماس اول</strong>
+            </a>
+
+            <a class="contact-link" href="tel:+93701249308">
+              <span>0701249308</span>
+              <strong>شماره تماس دوم</strong>
+            </a>
+
+            <a class="contact-link" href="https://t.me/EmranGSM" target="_blank" rel="noopener">
+              <span>@EmranGSM</span>
+              <strong>Telegram</strong>
+            </a>
+
+            <a class="contact-link" href="https://instagram.com/emran_nazary0" target="_blank" rel="noopener">
+              <span>@emran_nazary0</span>
+              <strong>Instagram</strong>
+            </a>
+
+            <a class="contact-link" href="mailto:awysm3719@gmail.com">
+              <span>awysm3719@gmail.com</span>
+              <strong>Email</strong>
+            </a>
+
+            <div class="contact-link">
+              <span>فرقه، هرات، افغانستان</span>
+              <strong>آدرس</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="text-align:center">
+    <div class="container">
+      <h2>برای استفاده از خدمات آماده هستید؟</h2>
+      <p style="color:var(--muted)">برای مشاهده خدمات و محاسبه قیمت وارد بخش خدمات شوید.</p>
+      <button class="btn" id="goServicesBottom" type="button">ورود به بخش خدمات</button>
+    </div>
+  </section>
+</main>
+
+<!-- صفحه دوم: خدمات -->
+<main id="servicesPage" class="page">
+
+  <section class="services-hero">
+    <div class="container">
+      <h1>خدمات مجازی</h1>
+      <p>انتخاب خدمات، محاسبه قیمت و ثبت سفارش</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container order-wrap">
+
+      <div class="card">
+        <h2 style="margin-top:0">ثبت سفارش اینستاگرام</h2>
+        <p style="margin-bottom:20px">
+          نوع خدمت و تعداد را انتخاب کنید تا قیمت سفارش محاسبه شود.
+        </p>
+
+        <form id="orderForm">
+
+          <div class="form-group">
+            <label for="platform">انتخاب پلتفرم</label>
+            <select id="platform">
+              <option value="Instagram">Instagram</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="service">انتخاب نوع خدمات</label>
+            <select id="service" required>
+              <option value="followers">فالوور</option>
+              <option value="likes">لایک</option>
+              <option value="views">بازدید</option>
+              <option value="special">پک ویژه</option>
+            </select>
+          </div>
+
+          <div class="form-group" id="quantityGroup">
+            <label for="quantity">تعداد مورد نظر</label>
+            <input
+              type="number"
+              id="quantity"
+              min="1"
+              step="1"
+              placeholder="مثلاً 1000"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="customerPhone">شماره تماس مشتری</label>
+            <input
+              type="tel"
+              id="customerPhone"
+              placeholder="شماره تماس خود را وارد کنید"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="orderLink">لینک پیج یا پست اینستاگرام</label>
+            <input
+              type="url"
+              id="orderLink"
+              placeholder="https://instagram.com/..."
+              required
+            >
+          </div>
+
+          <div class="price-box">
+            <small>قیمت نهایی سفارش</small>
+            <div class="price" id="priceDisplay">0 AFN</div>
+            <small id="rateDescription">تعداد را وارد کنید.</small>
+          </div>
+
+          <button class="btn" type="submit" style="width:100%">
+            ساخت فاکتور سفارش
+          </button>
+        </form>
+
+        <!-- فاکتور -->
+        <div class="invoice" id="invoice">
+          <h3>ORDER INVOICE</h3>
+          <div class="invoice-brand">EMRAN NAZARY</div>
+
+          <div class="invoice-row">
+            <span>خدمت و تعداد</span>
+            <strong id="invService"></strong>
+          </div>
+
+          <div class="invoice-row">
+            <span>شماره تماس مشتری</span>
+            <strong id="invPhone" class="ltr"></strong>
+          </div>
+
+          <div class="invoice-row">
+            <span>لینک سفارش</span>
+            <strong id="invLink" class="ltr"></strong>
+          </div>
+
+          <div class="invoice-total" id="invTotal"></div>
+
+          <div class="invoice-actions">
+            <a id="telegramSend" class="btn" href="#" target="_blank" rel="noopener">
+              ارسال فاکتور در تلگرام
+            </a>
+
+            <button id="copyInvoice" class="btn btn-outline" type="button">
+              کپی فاکتور
+            </button>
+          </div>
+
+          <a
+            id="telegramShare"
+            class="btn btn-outline"
+            href="#"
+            target="_blank"
+            rel="noopener"
+            style="width:100%;margin-top:10px"
+          >
+            گزینه جایگزین تلگرام
+          </a>
+
+          <p class="notice">
+            برای نهایی شدن سفارش، فاکتور را در تلگرام بررسی و شخصاً ارسال کنید.
+          </p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:20px">
+        <h3>تعرفه خدمات</h3>
+        <p>قیمت هر ۱۰۰۰ واحد و نرخ سفارش‌های بیشتر از ۵۰۰۰ واحد:</p>
+
+        <div class="tariff-list">
+          <div class="tariff">
+            <span>فالوور تا ۵۰۰۰</span>
+            <span>۱۲۰ افغانی / ۱۰۰۰</span>
+          </div>
+          <div class="tariff">
+            <span>فالوور بیشتر از ۵۰۰۰</span>
+            <span>۹۵ افغانی / ۱۰۰۰</span>
+          </div>
+          <div class="tariff">
+            <span>لایک تا ۵۰۰۰</span>
+            <span>۹۰ افغانی / ۱۰۰۰</span>
+          </div>
+          <div class="tariff">
+            <span>لایک بیشتر از ۵۰۰۰</span>
+            <span>۸۰ افغانی / ۱۰۰۰</span>
+          </div>
+          <div class="tariff">
+            <span>بازدید تا ۵۰۰۰</span>
+            <span>۵ افغانی / ۱۰۰۰</span>
+          </div>
+          <div class="tariff">
+            <span>بازدید بیشتر از ۵۰۰۰</span>
+            <span>۴ افغانی / ۱۰۰۰</span>
+          </div>
+        </div>
+
+        <p style="margin-top:16px">
+          قیمت پک ویژه هنوز در این نسخه تعریف نشده است.
+          برای دریافت قیمت دقیق آن با تلگرام تماس بگیرید.
+        </p>
+
+        <a class="btn" href="https://t.me/EmranGSM" target="_blank" rel="noopener" style="margin-top:13px">
+          پرسش درباره پک ویژه
+        </a>
+      </div>
+
+      <div style="text-align:center;margin-top:25px">
+        <button class="btn btn-outline" id="backAbout" type="button">
+          بازگشت به درباره عمران نظری
+        </button>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div style="direction:ltr;color:var(--blue);font-weight:bold">EMRAN NAZARY</div>
+    <div>Software & Network Specialist</div>
+    <div>© <span id="year"></span> All Rights Reserved.</div>
+  </div>
+</footer>
 
 <script>
-var ct='';
-var sd={
-f:{t:'فالوور اینستاگرام',n:'با گارانتی معتبر',p:[{q:1000,l:'1K فالوور',c:120},{q:5000,l:'5K فالوور',c:500},{q:10000,l:'10K فالوور',c:900}],o:[{q:1000,x:'1K فالوور',c:120},{q:2000,x:'2K فالوور',c:240},{q:3000,x:'3K فالوور',c:360},{q:5000,x:'5K فالوور',c:500},{q:10000,x:'10K فالوور',c:900},{q:20000,x:'20K فالوور',c:1800},{q:50000,x:'50K فالوور',c:4500}]},
-l:{t:'لایک اینستاگرام',n:'با ضمانت · حداکثر سفارش 100K',p:[{q:1000,l:'1K لایک',c:90},{q:5000,l:'5K لایک',c:400},{q:10000,l:'10K لایک',c:700}],o:[{q:1000,x:'1K لایک',c:90},{q:2000,x:'2K لایک',c:180},{q:5000,x:'5K لایک',c:400},{q:10000,x:'10K لایک',c:700},{q:25000,x:'25K لایک',c:1750},{q:50000,x:'50K لایک',c:3500},{q:100000,x:'100K لایک (حداکثر)',c:7000}]},
-v:{t:'ویو اینستاگرام',n:'حداکثر سفارش 10M',p:[{q:10000,l:'10K ویو',c:30},{q:50000,l:'50K ویو',c:120},{q:100000,l:'100K ویو',c:200}],o:[{q:10000,x:'10K ویو',c:30},{q:20000,x:'20K ویو',c:60},{q:50000,x:'50K ویو',c:120},{q:100000,x:'100K ویو',c:200},{q:500000,x:'500K ویو',c:1000},{q:1000000,x:'1M ویو',c:2000},{q:5000000,x:'5M ویو',c:10000},{q:10000000,x:'10M ویو (حداکثر)',c:20000}]}
+/* تغییر بین دو صفحه مستقل */
+const aboutPage = document.getElementById("aboutPage");
+const servicesPage = document.getElementById("servicesPage");
+const aboutTab = document.getElementById("aboutTab");
+const servicesTab = document.getElementById("servicesTab");
+
+function showPage(pageName){
+  const showAbout = pageName === "about";
+
+  aboutPage.classList.toggle("active", showAbout);
+  servicesPage.classList.toggle("active", !showAbout);
+
+  aboutTab.classList.toggle("active", showAbout);
+  servicesTab.classList.toggle("active", !showAbout);
+
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+aboutTab.addEventListener("click",()=>showPage("about"));
+servicesTab.addEventListener("click",()=>showPage("services"));
+document.getElementById("goServices").addEventListener("click",()=>showPage("services"));
+document.getElementById("goServicesBottom").addEventListener("click",()=>showPage("services"));
+document.getElementById("backAbout").addEventListener("click",()=>showPage("about"));
+document.getElementById("homeLogo").addEventListener("click",(event)=>{
+  event.preventDefault();
+  showPage("about");
+});
+
+/* حالت روشن و تاریک */
+document.getElementById("themeToggle").addEventListener("click",()=>{
+  document.body.classList.toggle("light");
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+/* محاسبه قیمت */
+const serviceInput = document.getElementById("service");
+const quantityInput = document.getElementById("quantity");
+const priceDisplay = document.getElementById("priceDisplay");
+const rateDescription = document.getElementById("rateDescription");
+const quantityGroup = document.getElementById("quantityGroup");
+
+const serviceNames = {
+  followers:"فالوور اینستاگرام",
+  likes:"لایک اینستاگرام",
+  views:"بازدید اینستاگرام",
+  special:"پک ویژه"
 };
-function sp(p){document.getElementById('pg-p').className=(p=='p'?'pg act':'pg');document.getElementById('pg-s').className=(p=='s'?'pg act':'pg');document.getElementById('t-p').className=(p=='p'?'tb act':'tb');document.getElementById('t-s').className=(p=='s'?'tb act':'tb');}
-function st(n){document.getElementById('st1').style.display=(n==1?'block':'none');document.getElementById('st2').style.display=(n==2?'block':'none');document.getElementById('st3').style.display=(n==3?'block':'none');}
-function ord(t){ct=t;var d=sd[t];st(3);document.getElementById('ot').innerText=d.t;document.getElementById('on').innerText=d.n;var pc=document.getElementById('pkc');pc.innerHTML='';d.p.forEach(function(k){var e=document.createElement('div');e.className='pk';e.innerHTML='<strong>'+k.l+'</strong><span>'+k.c+' افغانی</span>';e.onclick=function(){document.getElementById('qs').value=k.q;cp();};pc.appendChild(e);});var s=document.getElementById('qs');s.innerHTML='';d.o.forEach(function(o){var op=document.createElement('option');op.value=o.q;op.dataset.c=o.c;op.dataset.x=o.x;op.innerText=o.x+' - '+o.c+' افغانی';s.appendChild(op);});cp();}
-function cp(){var s=document.getElementById('qs'),op=s.options[s.selectedIndex],q=parseInt(s.value);document.getElementById('tp').innerText=op.dataset.c+' افغانی';document.querySelectorAll('.pk').forEach(function(e,i){e.classList.toggle('s',sd[ct].p[i].q==q)});}
-function tg(){var s=document.getElementById('qs'),op=s.options[s.selectedIndex],l=document.getElementById('ol').value.trim(),p=document.getElementById('op').value.trim();if(!l){alert('لینک را وارد کنید');return;}if(!p){alert('شماره تماس را وارد کنید');return;}var m='سفارش جدید از سایت:\nخدمت: '+sd[ct].t+'\nتعداد: '+op.dataset.x+'\nقیمت کل: '+op.dataset.c+' افغانی\nلینک: '+l+'\nشماره تماس: '+p;window.location.href=atob('aHR0cHM6Ly90Lm1lL0VtcmFuR1NNP3RleHQ9')+encodeURIComponent(m);}
+
+function calculatePrice(){
+  const service = serviceInput.value;
+  const quantity = Number(quantityInput.value);
+
+  if(service === "special"){
+    priceDisplay.textContent = "تماس بگیرید";
+    rateDescription.textContent = "قیمت پک ویژه باید از طریق تلگرام تأیید شود.";
+    return null;
+  }
+
+  if(!Number.isInteger(quantity) || quantity < 1){
+    priceDisplay.textContent = "0 AFN";
+    rateDescription.textContent = "تعداد معتبر را وارد کنید.";
+    return null;
+  }
+
+  let rate = 0;
+  let description = "";
+
+  if(service === "followers"){
+    rate = quantity > 5000 ? 95 : 120;
+    description = quantity > 5000
+      ? "نرخ تخفیفی: هر ۱۰۰۰ فالوور ۹۵ افغانی"
+      : "هر ۱۰۰۰ فالوور ۱۲۰ افغانی";
+  }
+
+  if(service === "likes"){
+    rate = quantity > 5000 ? 80 : 90;
+    description = quantity > 5000
+      ? "نرخ تخفیفی: هر ۱۰۰۰ لایک ۸۰ افغانی"
+      : "هر ۱۰۰۰ لایک ۹۰ افغانی";
+  }
+
+  if(service === "views"){
+    rate = quantity > 5000 ? 4 : 5;
+    description = quantity > 5000
+      ? "نرخ تخفیفی: هر ۱۰۰۰ بازدید ۴ افغانی"
+      : "هر ۱۰۰۰ بازدید ۵ افغانی";
+  }
+
+  /* محاسبه متناسب با تعداد؛ بخش ناقص ۱۰۰۰ نیز محاسبه می‌شود */
+  const total = Math.ceil(quantity * rate / 1000);
+
+  priceDisplay.textContent = total.toLocaleString("en-US") + " AFN";
+  rateDescription.textContent = description;
+
+  return total;
+}
+
+serviceInput.addEventListener("change",()=>{
+  const isSpecial = serviceInput.value === "special";
+  quantityGroup.style.display = isSpecial ? "none" : "block";
+  quantityInput.required = !isSpecial;
+  calculatePrice();
+});
+
+quantityInput.addEventListener("input",calculatePrice);
+
+/* ساخت فاکتور */
+let currentInvoiceText = "";
+
+document.getElementById("orderForm").addEventListener("submit",(event)=>{
+  event.preventDefault();
+
+  const service = serviceInput.value;
+  const quantity = Number(quantityInput.value);
+  const phone = document.getElementById("customerPhone").value.trim();
+  const link = document.getElementById("orderLink").value.trim();
+
+  if(service === "special"){
+    alert("قیمت پک ویژه در سیستم ثبت نشده است. لطفاً از طریق تلگرام پرس‌وجو کنید.");
+    return;
+  }
+
+  if(!Number.isInteger(quantity) || quantity < 1){
+    alert("لطفاً تعداد صحیح و معتبر وارد کنید.");
+    return;
+  }
+
+  if(!phone || !link){
+    alert("شماره تماس و لینک سفارش را تکمیل کنید.");
+    return;
+  }
+
+  const total = calculatePrice();
+  if(total === null) return;
+
+  const formattedQuantity = quantity.toLocaleString("en-US");
+  const formattedTotal = total.toLocaleString("en-US");
+
+  document.getElementById("invService").textContent =
+    serviceNames[service] + " - " + formattedQuantity;
+
+  document.getElementById("invPhone").textContent = phone;
+  document.getElementById("invLink").textContent = link;
+  document.getElementById("invTotal").textContent =
+    formattedTotal + " افغانی";
+
+  currentInvoiceText =
+`EMRAN NAZARY
+ORDER INVOICE
+
+خدمت و تعداد: ${serviceNames[service]} - ${formattedQuantity}
+قیمت نهایی: ${formattedTotal} افغانی
+شماره تماس مشتری: ${phone}
+لینک سفارش: ${link}`;
+
+  const encodedText = encodeURIComponent(currentInvoiceText);
+
+  /* لینک مستقیم گفت‌وگو با حساب تلگرام */
+  document.getElementById("telegramSend").href =
+    "https://t.me/EmranGSM?text=" + encodedText;
+
+  /* لینک جایگزین اشتراک‌گذاری */
+  document.getElementById("telegramShare").href =
+    "https://t.me/share/url?url=" +
+    encodeURIComponent("https://t.me/EmranGSM") +
+    "&text=" + encodedText;
+
+  const invoice = document.getElementById("invoice");
+  invoice.style.display = "block";
+  invoice.scrollIntoView({behavior:"smooth",block:"center"});
+});
+
+/* کپی فاکتور */
+document.getElementById("copyInvoice").addEventListener("click",async()=>{
+  if(!currentInvoiceText) return;
+
+  const button = document.getElementById("copyInvoice");
+
+  try{
+    await navigator.clipboard.writeText(currentInvoiceText);
+    button.textContent = "فاکتور کپی شد ✓";
+  }catch(error){
+    const textarea = document.createElement("textarea");
+    textarea.value = currentInvoiceText;
+    textarea.style.position = "fixed";
+    textarea.style.opacity = "0";
+    document.body.appendChild(textarea);
+    textarea.select();
+
+    const copied = document.execCommand("copy");
+    textarea.remove();
+
+    button.textContent = copied
+      ? "فاکتور کپی شد ✓"
+      : "کپی نشد؛ متن را دستی انتخاب کنید";
+  }
+
+  setTimeout(()=>{
+    button.textContent = "کپی فاکتور";
+  },2500);
+});
 </script>
+
 </body>
 </html>
