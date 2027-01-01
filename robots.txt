@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://emrannazary-cmd.github.io/sitemap.xml
